@@ -24,6 +24,7 @@ contract RWS is ERC20, ERC20Burnable, ERC20Pausable, AccessControl {
         uint256 maxSupply_,
         address admin
     ) ERC20("Real World Services", "RWS") {
+        require(admin != address(0), "RWS: admin is zero");
         MAX_SUPPLY = maxSupply_;
 
         _grantRole(DEFAULT_ADMIN_ROLE, admin);

@@ -13,8 +13,6 @@ A Solidity ERC20 token with advanced controls and custom logic.
 - **Pausable:** Ability to pause/unpause all transfers.  
 - **Supply Cap:** Maximum token supply enforced.  
 - **Non-Upgradable:** Immutable contract logic.  
-- **Whitelist:** Custom whitelist logic for holders above threshold.  
-- **Threshold Logic:** Holders over 1M tokens must be whitelisted.  
 
 ## Quick Commands
 
