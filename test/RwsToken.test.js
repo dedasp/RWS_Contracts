@@ -36,6 +36,13 @@ describe("RWS_NON_WHITELIST Token", function () {
     expect(await token.MAX_SUPPLY()).to.equal(MAX_SUPPLY);
   });
 
+  it("reverts when admin is zero address", async function () {
+    const RWS = await ethers.getContractFactory("RWS");
+    await expect(RWS.deploy(MAX_SUPPLY, ethers.ZeroAddress)).to.be.revertedWith(
+      "RWS: admin is zero"
+    );
+  });
+
   /* ------------------ Minting ------------------ */
 
   it("admin can mint within cap", async function () {
